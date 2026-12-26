@@ -135,6 +135,232 @@
     "puntuacion": 28
   },
   {
+    "id": "da676a846be7",
+    "tipo": "comparativa",
+    "titulo": "Systeme.io vs MailerLite",
+    "herramientas": [
+      "systeme",
+      "mailerlite"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 28
+  },
+  {
+    "id": "c0bffc4c5a7f",
+    "tipo": "comparativa",
+    "titulo": "Systeme.io vs Brevo",
+    "herramientas": [
+      "systeme",
+      "brevo"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 28
+  },
+  {
+    "id": "f29392b89e71",
+    "tipo": "comparativa",
+    "titulo": "beehiiv vs MailerLite",
+    "herramientas": [
+      "beehiiv",
+      "mailerlite"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 28
+  },
+  {
+    "id": "24e196ab55b0",
+    "tipo": "comparativa",
+    "titulo": "beehiiv vs Brevo",
+    "herramientas": [
+      "beehiiv",
+      "brevo"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 28
+  },
+  {
+    "id": "413caf3d6876",
+    "tipo": "comparativa",
+    "titulo": "GetResponse vs MailerLite",
+    "herramientas": [
+      "getresponse",
+      "mailerlite"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 28
+  },
+  {
+    "id": "5c9066721367",
+    "tipo": "comparativa",
+    "titulo": "GetResponse vs Brevo",
+    "herramientas": [
+      "getresponse",
+      "brevo"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 28
+  },
+  {
+    "id": "8f68636454f0",
+    "tipo": "comparativa",
+    "titulo": "Kit (ConvertKit) vs MailerLite",
+    "herramientas": [
+      "kit",
+      "mailerlite"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 28
+  },
+  {
+    "id": "0bb8507ab27a",
+    "tipo": "comparativa",
+    "titulo": "Kit (ConvertKit) vs Brevo",
+    "herramientas": [
+      "kit",
+      "brevo"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 28
+  },
+  {
+    "id": "d38c3a94c274",
+    "tipo": "comparativa",
+    "titulo": "Hostinger vs Tally",
+    "herramientas": [
+      "hostinger",
+      "tally"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 28
+  },
+  {
+    "id": "989224e3c164",
+    "tipo": "comparativa",
+    "titulo": "MailerLite vs Brevo",
+    "herramientas": [
+      "mailerlite",
+      "brevo"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 28
+  },
+  {
+    "id": "2de0426eb307",
+    "tipo": "noticia",
+    "titulo": "Tutorial de n8n, crea tu primera automatización con IA - Pasquale Pillitteri",
+    "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcU95aVNaMXQzc3lBLWhfQzE3aUprTTdBY1ZiczJwN3REalRuc2U5S2ctYWFlTE9SRldDdmhjbnBUbG1iVkpRYzFWMk1FbXVwX0ZqNVpDeDBndjF6YzBBUTM2WU50cUFWTXZ0VnN0aDBSRk13THMxZVhlTERrLVA3SWU3MklrRkp5dHc?oc=5",
+    "resumen": "Tutorial de n8n, crea tu primera automatización con IA Pasquale Pillitteri",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-24T13:05:50.000Z",
+    "herramientas": [
+      "make",
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 25
+  },
+  {
+    "id": "35c51499ada9",
+    "tipo": "noticia",
+    "titulo": "Automatización de ventas con IA n8n y Zoho CRM - HiTech.Expert",
+    "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTTRXcFBzM2tMX1VTQ3lTOERCM3BjQVBZdzBzb29qcWxFN044M2FFSktMWDhvXzMtMDQwbGxveGtVSDFTam9pekhqN3dTeFBvSkNBTHRtYU9BTGViTk5WUW93bHVFaGloanlUMUlfN3F2LXJwdThKa1JzcWs3cHE0NUxHMGxpNDhJRWUyal8zeUptLTd5MHRCTXln?oc=5",
+    "resumen": "Automatización de ventas con IA n8n y Zoho CRM HiTech.Expert",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-24T11:41:32.000Z",
+    "herramientas": [
+      "make",
+      "n8n",
+      "brevo"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 25
+  },
+  {
+    "id": "eeda776404e2",
+    "tipo": "noticia",
+    "titulo": "n8n: automatización por eventos en producción - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2JFU3hOR3U1NFBDczJKYl9oZlZQSkg3NHdnV19CQ3Bqbk5zWjB2WjVHMGd4dzB5QXFmRnpmNFU5eDlVQVAzbEpyMUM5WmhOVENlbzFLNko3NjA1OW42anVsYkh5TlRQYmJ2Y1ZmYjFOMXV2S1NGcXpvdzM5ZWFaMg?oc=5",
+    "resumen": "n8n: automatización por eventos en producción El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-23T19:06:22.000Z",
+    "herramientas": [
+      "make",
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 24.3
+  },
+  {
+    "id": "19b3cb6f0b9d",
+    "tipo": "noticia",
+    "titulo": "Cómo ejecutar DeepSeek en un VPS n8n: 7 pasos fáciles - Hostinger",
+    "enlace": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zVUNEVjVBaDlIZUlEdF96UWN1SHZNOUhSZDBiRk5hNHBLNF9SaFl6bElCTEpvR3dYZXFWV3ViMTcyVm1lM1ZKODRmTmpPRk0xaE9VbFRpU2tDdVR3OWowak0xYUFyYm9EMkI0WXhZWmUzVzZhcHc?oc=5",
+    "resumen": "Cómo ejecutar DeepSeek en un VPS n8n: 7 pasos fáciles Hostinger",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-21T08:00:00.000Z",
+    "herramientas": [
+      "n8n",
+      "hostinger"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 21.8
+  },
+  {
+    "id": "0399d2439504",
+    "tipo": "noticia",
+    "titulo": "Guía completa: cómo instalar n8n automática y manualmente - Hostinger",
+    "enlace": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JaGJNSlRkRDVFRGpaRUJLcmdqdm0xZUJicEJPT0FuZ1dBdjJ3dTVFMDlNcW1LNEhYSFI0RHBscVNrZ1RqbFVQdFBxLXY4azlDSU1fTUJNZTc5TThkSzhyWlpSSjItRTMxcHc?oc=5",
+    "resumen": "Guía completa: cómo instalar n8n automática y manualmente Hostinger",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-21T08:00:00.000Z",
+    "herramientas": [
+      "n8n",
+      "hostinger"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 21.8
+  },
+  {
     "id": "5d4ff1b36924",
     "tipo": "lista",
     "titulo": "Alternativas a Systeme.io",
@@ -293,6 +519,205 @@
     "puntuacion": 20
   },
   {
+    "id": "7836220cf521",
+    "tipo": "lista",
+    "titulo": "Alternativas a Hostinger",
+    "herramientas": [
+      "hostinger",
+      "tally"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 20
+  },
+  {
+    "id": "f4ccd86123b1",
+    "tipo": "lista",
+    "titulo": "Alternativas a MailerLite",
+    "herramientas": [
+      "mailerlite",
+      "systeme",
+      "beehiiv",
+      "getresponse",
+      "kit",
+      "brevo"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 20
+  },
+  {
+    "id": "befdee28dae3",
+    "tipo": "lista",
+    "titulo": "Alternativas a Brevo",
+    "herramientas": [
+      "brevo",
+      "systeme",
+      "beehiiv",
+      "getresponse",
+      "kit",
+      "mailerlite"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 20
+  },
+  {
+    "id": "87f8d772c76a",
+    "tipo": "lista",
+    "titulo": "Alternativas a Tally",
+    "herramientas": [
+      "tally",
+      "hostinger"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 20
+  },
+  {
+    "id": "b313a634eda4",
+    "tipo": "noticia",
+    "titulo": "Cómo automatizar tareas con n8n y agentes de IA: ejemplos prácticos y cómo alojarlos en Hostinger - WIRED",
+    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa1BTcmJzYU5xeG1zY2ZQOGt4M21KSzR5Ym9URzI0dk1velBoaVJvNGREYjRud3diMTZqM0F2Z1ByY0JxMzBEZ1E0bUVzUWdwUGpUYzJ2aTJRQUlLcmYzeXQxX093NXAtM1VrV1otSkhHOVAyQ2xhMjIxNzJMYjdWZ1VQX2hUR0p6cU16UkRXUEw4VDZ2dUE?oc=5",
+    "resumen": "Cómo automatizar tareas con n8n y agentes de IA: ejemplos prácticos y cómo alojarlos en Hostinger WIRED",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-09T08:00:00.000Z",
+    "herramientas": [
+      "n8n",
+      "hostinger"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 20
+  },
+  {
+    "id": "f12dc21de29e",
+    "tipo": "noticia",
+    "titulo": "Cómo integrar WhatsApp y n8n para crear flujos automáticos - Hostinger",
+    "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EcVpBYkpzWG0wSDlhdUxqbEtiZlN5Zzh2Z2V6VDRyRWZ5UlFuangyQUF6M1JyandPUzFsa2dCYWl4VUQ0NHNIa0U5YlJOa1puTlFmaGQ5XzZ0ekEyTHhHZUZ6N1lpYktjUWdfTTFTaG9vVGpCcUpnWTZabw?oc=5",
+    "resumen": "Cómo integrar WhatsApp y n8n para crear flujos automáticos Hostinger",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-14T08:00:00.000Z",
+    "herramientas": [
+      "n8n",
+      "hostinger"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 20
+  },
+  {
+    "id": "db3d60b7795b",
+    "tipo": "noticia",
+    "titulo": "Requisitos de VPS para n8n: guía completa para 2026 - Hostinger",
+    "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxQjdGYUpONVhBUlR0OFNJdWRrSnczWEZEY2ZXLUJacGRLVkNGVjFkZTNtbWhES1BTWDdteXdhU09BVE5WbG04NWFKZ0RZZUxSaW9iWHR5emRTaUIyTldaMW1iclBrR3dJREtj?oc=5",
+    "resumen": "Requisitos de VPS para n8n: guía completa para 2026 Hostinger",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-14T08:00:00.000Z",
+    "herramientas": [
+      "n8n",
+      "hostinger"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 20
+  },
+  {
+    "id": "7f15198f2524",
+    "tipo": "noticia",
+    "titulo": "n8n: La revolución de la automatización de flujos de trabajo con IA de código abierto – Reseña completa. - quasa.io",
+    "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3IzZXV6RFNQLVRCX3ZBV1BOaC0wTXQ2MlUxSlNSbWRRT0p5NjJqejV1TGRNYWZoT20xb0VqV25FeGVrUVViQ2lLVTRBS3ZjelBSblAxU0FobHMtOWFSU29jNFNDN0R6MGVkakxaN3VFcW5ZTHRUcmVBU2tlRGowWk5oMC1mOTVIN2FSZ0xCSFF2QWRFYUZ3YmIyamNzZFdvZkthQkNxem9Pd2laa1UxWHZYV0RHRjFFZnNpY3hHdXk2UTgx?oc=5",
+    "resumen": "n8n: La revolución de la automatización de flujos de trabajo con IA de código abierto – Reseña completa. quasa.io",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-03T08:00:00.000Z",
+    "herramientas": [
+      "make",
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 20
+  },
+  {
+    "id": "5b49b645b1e3",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs amplía su apuesta empresarial con modelos personalizados y agentes de IA - DiarioBitcoin",
+    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeDNJazFjNmJtRFFwNEhqZ1hyN0Z4SFYwVFRfU1dqZmQyaXpNMnNLODhSQXJRY1NveXlJWjk1OTJKbV9VdkJmRWZwMC1yMjRnUktOM0dCTGFaY2RDRHZMZ0F3bFRhUWo3T3VGZWsyWDV5YUJIWUFnRHpTdGZDeHowUWZzS1FIbWRxcU5IMGFMcFhWWmRzX2w0UjhveUk5LWZlOFFQN295X2VjT0FNM3hTdTctamdtN1NYajV5RGZCQmZlLWs?oc=5",
+    "resumen": "ElevenLabs amplía su apuesta empresarial con modelos personalizados y agentes de IA DiarioBitcoin",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-11T08:00:00.000Z",
+    "herramientas": [
+      "n8n",
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 20
+  },
+  {
+    "id": "6e463714ee81",
+    "tipo": "noticia",
+    "titulo": "Capitalización bursátil de SEMrush Holdings, Inc. Class A: FWB:628 - TradingView",
+    "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fWmZkOGVTckdRdWY1ckZiZThkRXl0bEFaelBaZVVHdERaV0hWWnhoM3N6VlVNcHNkTldSVkc3T0JLb2Q2Z0pTNUNDajZSRlg4VnVkT3hjU2ltMVBLOFVpRUV2Nk9pRXY2Tlg2bWowZ0xUMzA?oc=5",
+    "resumen": "Capitalización bursátil de SEMrush Holdings, Inc. Class A: FWB:628 TradingView",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-25T20:11:56.000Z",
+    "herramientas": [
+      "semrush"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 16.3
+  },
+  {
+    "id": "a86e67e8d09b",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs, la startup de voz, ya vale US$22.000M - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZWRVRW9nNGpuR1lZWlhOODcydU9lUHZadjV4cjRFMmZBV1Q0WVhxQS1vZ0VhTm5sVS1BekdUdVlFTWRLNnZIcTg1dU8xSjNGVXpNbkdqTnlwUzQyanpkUHcxOC05bk1mbWRsYVVoM2NRS0FCdmp2WW1UdDVlOVVSbGRobw?oc=5",
+    "resumen": "ElevenLabs, la startup de voz, ya vale US$22.000M El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-25T18:06:24.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 16.3
+  },
+  {
+    "id": "6b6986b76be5",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs escala a 22.000 M$ de valoración: la startup de voz que nació de un mal doblaje - Merca2.es",
+    "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnJndzZTRGhUR3E2QUdSUllNS0F6RC1ONFFrTHFYMFRTSDdNSHFDdnJVbFhKcVVDdTVqVE1hOUdMTTF4SVN4VjFaWXhCb09CV1dweE0ta0pPQU1MQlJJMFl5c090TG5LbnFuZUkzbXoxQjBSLXQ5ZTczOTl3aS00WVFSdXU?oc=5",
+    "resumen": "ElevenLabs escala a 22.000 M$ de valoración: la startup de voz que nació de un mal doblaje Merca2.es",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-25T17:08:01.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 16.2
+  },
+  {
+    "id": "8c851e40b767",
+    "tipo": "noticia",
+    "titulo": "n8n corrige CVE-2026-159204, una fuga de secretos en nodos IA - Observatorio Blockchain",
+    "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaG14ZTlsdWN2WFJFQldZeEdVUndZUFlRQlYzQ29GSm9JMnl0VDcwQ2NFRUlobDFMUFR5UkViZzMxQlR2Z2tfRFVkVlhtN1prVWltVl96cG9CZWVGZTZiRlVrVGhjS3p6LTFac05nNTFsdkJvQ19TaWZudldMNXlNekNSVmpHcUd1MGt6NGtGUUpSSElzbWNsWXFSWTN3cUM4bXc?oc=5",
+    "resumen": "n8n corrige CVE-2026-159204, una fuga de secretos en nodos IA Observatorio Blockchain",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-25T16:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 16.2
+  },
+  {
     "id": "e283e2fb86d6",
     "tipo": "resena",
     "titulo": "Systeme.io: reseña, precios y cómo empezar",
@@ -445,5 +870,1335 @@
     "fecha": null,
     "estado": "pendiente",
     "puntuacion": 16
+  },
+  {
+    "id": "cbd947ae293f",
+    "tipo": "resena",
+    "titulo": "MailerLite: reseña, precios y cómo empezar",
+    "herramientas": [
+      "mailerlite"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 16
+  },
+  {
+    "id": "bd843952fa93",
+    "tipo": "resena",
+    "titulo": "Brevo: reseña, precios y cómo empezar",
+    "herramientas": [
+      "brevo"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 16
+  },
+  {
+    "id": "3b3b5fa2cc79",
+    "tipo": "resena",
+    "titulo": "Tally: reseña, precios y cómo empezar",
+    "herramientas": [
+      "tally"
+    ],
+    "enlace": null,
+    "resumen": "",
+    "fuente": "catálogo",
+    "fecha": null,
+    "estado": "pendiente",
+    "puntuacion": 16
+  },
+  {
+    "id": "60d01eed2ad8",
+    "tipo": "noticia",
+    "titulo": "n8n Werk",
+    "enlace": "https://www.producthunt.com/products/n8n-io",
+    "resumen": "Run coding agents and bots in one open-source workspace Discussion | Link",
+    "fuente": "Product Hunt",
+    "fecha": "2026-12-23T18:21:45.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 14.3
+  },
+  {
+    "id": "5557eefadcd1",
+    "tipo": "noticia",
+    "titulo": "¿Cartesia o ElevenLabs para voz en español? El coste no decide solo - quasa.io",
+    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRXZPd2lwNXlLRDZwR3RqYk1KQnlLMU13M1ZRWkE3WmNOSzZNR1JMMC1aZWdZZHZhLVRMNUJuWDBJRkNib3gtR2dZWUJVOVowQlFubFJta2RBZG84Ykg2YjQ0WWxzN3YtMzNTMnNhc1ZDNlFDcE9xUXZyNW1sRUNLS3NOa1JyU0RoNS16MEV2U2g1bFJaekE?oc=5",
+    "resumen": "¿Cartesia o ElevenLabs para voz en español? El coste no decide solo quasa.io",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-23T16:20:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 14.2
+  },
+  {
+    "id": "7344b7316595",
+    "tipo": "noticia",
+    "titulo": "n8n: webhooks o event streaming, cuál elegir - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRY191bVA2ZnpERTV5OUhXVVMtVHl0VWVEMk9jdnk3VzU0UkdCeE52TlA5NnZQdnlZU2Q4YzlRZDlnWEFEYTV1SzdQV2NNY0VaVHBlZWp4WmZVZFdvX2diNmhlMHBCRDlKZkhfRWtlZWxoQlZoNnZpZFlGLWxvQQ?oc=5",
+    "resumen": "n8n: webhooks o event streaming, cuál elegir El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-23T17:39:24.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 14.2
+  },
+  {
+    "id": "df6243ba9da6",
+    "tipo": "noticia",
+    "titulo": "Airgen",
+    "enlace": "https://www.producthunt.com/products/airgen",
+    "resumen": "Self-improving AI agent teams in your own cloud Discussion | Link",
+    "fuente": "Product Hunt",
+    "fecha": "2026-12-23T10:49:38.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 14
+  },
+  {
+    "id": "c38617ada623",
+    "tipo": "noticia",
+    "titulo": "API Pagination: Methods, Examples, and Best Practices",
+    "enlace": "https://blog.n8n.io/api-pagination/",
+    "resumen": "A technical guide to API pagination. Learn what breaks without it, how different methods compare, and how to handle silent failures in n8n.",
+    "fuente": "n8n blog",
+    "fecha": "2026-12-23T05:03:01.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 13.7
+  },
+  {
+    "id": "9538a58bb092",
+    "tipo": "noticia",
+    "titulo": "Bob",
+    "enlace": "https://www.producthunt.com/products/bob-6",
+    "resumen": "Open-source 3D engine your AI agent can drive Discussion | Link",
+    "fuente": "Product Hunt",
+    "fecha": "2026-12-22T21:58:17.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 13.4
+  },
+  {
+    "id": "838dd5a35c07",
+    "tipo": "noticia",
+    "titulo": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+    "enlace": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "resumen": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. There are some trade-offs, though. Links are keys, and not every provider gives its agents the same freedom to browse. We originally built PCP as part of an upcoming proprietary product. But given where LLM providers are heading ",
+    "fuente": "Hacker News (Show HN)",
+    "fecha": "2026-12-22T20:11:22.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 13.3
+  },
+  {
+    "id": "df3c1e7692ce",
+    "tipo": "noticia",
+    "titulo": "Show HN: Native macOS Immich App",
+    "enlace": "https://semblense.ricobeck.de",
+    "resumen": "I've been hosting an Immich instance for a while now, and the mobile apps are just okay. However, coming from Photos.app on a Mac, I missed having a real, native Mac app. So, I tried to make one. Check it out! The TestFlight link on the page is free. Comments URL: https://news.ycombinator.com/item?id=51008514 Points: 94 # Comments: 27",
+    "fuente": "Hacker News (Show HN)",
+    "fecha": "2026-12-22T15:53:08.000Z",
+    "herramientas": [
+      "hostinger"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 13.2
+  },
+  {
+    "id": "8cfb14e5c7d1",
+    "tipo": "noticia",
+    "titulo": "MusicXML Singer",
+    "enlace": "https://www.producthunt.com/products/musicxml-singer",
+    "resumen": "Hear every choir part sung, by you or by your AI agent Discussion | Link",
+    "fuente": "Product Hunt",
+    "fecha": "2026-12-22T10:03:41.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 12.9
+  },
+  {
+    "id": "792bd9d77d28",
+    "tipo": "noticia",
+    "titulo": "Pushary for Partners",
+    "enlace": "https://www.producthunt.com/products/pushary",
+    "resumen": "Bring users back when your AI agent needs their OK Discussion | Link",
+    "fuente": "Product Hunt",
+    "fecha": "2026-12-14T14:08:15.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "cbf16cac9e6f",
+    "tipo": "noticia",
+    "titulo": "New in n8n Agents: Guardrails",
+    "enlace": "https://blog.n8n.io/new-in-n8n-agents-guardrails/",
+    "resumen": "Every agent prompt has had a line like this somewhere: Never share customer email addresses. Don t make refunds over 100. Stay on topic. Most of the time, the model listens. But most of the time isn t good",
+    "fuente": "n8n blog",
+    "fecha": "2026-12-18T16:04:34.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "e131d6f48a92",
+    "tipo": "noticia",
+    "titulo": "How to Maintain an Open Source GitHub Project with n8n",
+    "enlace": "https://blog.n8n.io/how-to-maintain-an-open-source-github-project-with-n8n/",
+    "resumen": "Two n8n workflows I use to maintain CodeCompanion.nvim: an agent that politely closes pull requests the project doesn't accept, and a weekly record of the traffic GitHub deletes after 14 days.",
+    "fuente": "n8n blog",
+    "fecha": "2026-12-18T10:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "bc66c3c84d1c",
+    "tipo": "noticia",
+    "titulo": "In 2026, partners chose n8n as the AI orchestration layer",
+    "enlace": "https://blog.n8n.io/partner-ecosystem-2026/",
+    "resumen": "Enterprises don t adopt AI alone. Getting AI agents out of pilots and into core business operations takes a platform that connects to every system, and people who know how to design, govern and run workflows at scale. That is why we spent the last 18 months building an",
+    "fuente": "n8n blog",
+    "fecha": "2026-12-17T14:14:07.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "4ac8672f9455",
+    "tipo": "noticia",
+    "titulo": "How we built an AI SDR that aligns with our company values",
+    "enlace": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/",
+    "resumen": "Putting agents in front of customers can come with risks. n8n automation engineer Josef Hlava and GTM leader Walid Sharif explain how they built a sales agent that creates real revenue outcomes while building user trust",
+    "fuente": "n8n blog",
+    "fecha": "2026-12-17T08:18:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "2fc2d942f7b0",
+    "tipo": "noticia",
+    "titulo": "n8n Assistant for Enterprise: more builders, same governance",
+    "enlace": "https://blog.n8n.io/n8n-assistant-for-enterprise-more-builders-same-governance-2/",
+    "resumen": "n8n Assistant builds, runs and fixes n8n workflows from plain language. Now in public beta for self-hosted Enterprise and Business, with admin controls.",
+    "fuente": "n8n blog",
+    "fecha": "2026-12-16T08:48:54.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "fbd743e64619",
+    "tipo": "noticia",
+    "titulo": "Introducing SCIM provisioning: n8n access that follows your identity provider",
+    "enlace": "https://blog.n8n.io/introducing-scim-provisioning-n8n-access-that-follows-your-identity-provider/",
+    "resumen": "n8n Enterprise now supports SCIM 2.0 user provisioning, so n8n accounts are created, updated and deactivated from the identity provider your IT team already manages.",
+    "fuente": "n8n blog",
+    "fecha": "2026-12-14T15:57:54.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "c42a06679f1d",
+    "tipo": "noticia",
+    "titulo": "ServiceNow lanza una herramienta de IA para migrar sistemas CRM - Portal ERP",
+    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3dZQnRyN3pBRlZIZU1iQzZtenF0ellVTmxfc29vQ3B4OHhBNkkwbVpGS05seG9OS0dSQmt2UmxjNDd2cGNGVnpfV0NQZFNwWHlFdWxJU3hrbjVDdFQtU2VsbDVfVDlrdUtGTWFua1ZVWFEwamRQeXJPNXdWbldsSmZXVWJkR3Z5M0xRWVRwMTM0V2hIX3NHckNRdGc?oc=5",
+    "resumen": "ServiceNow lanza una herramienta de IA para migrar sistemas CRM Portal ERP",
+    "fuente": "Google Noticias: herramientas IA",
+    "fecha": "2026-11-13T08:00:00.000Z",
+    "herramientas": [
+      "brevo"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "63694372293f",
+    "tipo": "noticia",
+    "titulo": "adELA y ElevenLabs impulsan el acceso gratuito a la preservación de la voz para las personas con ELA en España - Federación Española de Enfermedades Raras",
+    "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPekNPN3M5eVU5VGcxVmZ5MXRmMDMtWXAtUlJ5T3pqQ0hnQkgwNkZONjlCdng5LW9rNEczRUVLdzNveTJVS3IwWGRTYTZMRHFCRnEwbUQ4MVowSGxoemlKNTVGM2NVblVpRFM5ck56TWtobmtNUFlXd3pEelYxWjdXTy1CcjllYjNPQ0FvblVCdTlNZ2I1ZHp0SFZKUllSdWN6Z0hCS0hlQTE1RkpPemhjOEpfRTF5VTdaOWJuempHMVJDby1KWWNHektkNkg4SHVmdUhRU3E1bWRidmVmT0dQV20zOXFUQktsQWxUbmdhTEtxeHltQ2loUmJ0UXZpc3dLN1VCblJiam1kZ29EX0FWNm5IS0duQQ?oc=5",
+    "resumen": "adELA y ElevenLabs impulsan el acceso gratuito a la preservación de la voz para las personas con ELA en España Federación Española de Enfermedades Raras",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-04T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "aa858a5ae31e",
+    "tipo": "noticia",
+    "titulo": "Qué es N8N, qué flujos de trabajo puedes hacer conectando aplicaciones con esta plataforma y cuál es su precio - Xataka",
+    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR21QS2pOSkJuVnkzYnhxZVBxVHdYMFlpNGlhV0RHTmw4OXNQQkNUNDhWTUlGblRfRXp6WVNNMExnZnM4QkdTampra0tiVFlDc1BtNEdtdllERDFRZUExQW0xZnpaWmVjdDdLQ2M1b0ZKOE0wSXUyRHpSVzY1NWt3NFRScEoxakJsNnNRSGRKTWY5UFJXeUhGSVJrTGZ2R2pvckF3NFFMek1yRnVrZmt2OHRFT0VYOG5yYkpKWmtxanpiQdIBxwFBVV95cUxQZUkxLUJNWWNTQldVUmJTQXgweTVISGdyZ0dDNDBQLUVKVzBIZENjOE1lMzN0SHpUQ3YxendhYnZOVnZTVzN5aENwVmVYTDFfZ1dmd1R2Vm8zTmVoM3pLRHUycHhwdERfYmc0dGcxY19fMndnU0tPVkVxQjZmd205WXZETnpDLUxzczY0V1FvM19XQ3Q1cFozRkw3WEVyeWJMekQzV2tfQUZZMEpRb1hWZlZzQks1WXhLdW91a3haSmZITUZGZ0tR?oc=5",
+    "resumen": "Qué es N8N, qué flujos de trabajo puedes hacer conectando aplicaciones con esta plataforma y cuál es su precio Xataka",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-04-15T07:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "337132a395e1",
+    "tipo": "noticia",
+    "titulo": "n8n lanza Nod, un agente personal de código abierto para Mac y Windows - Unite.AI",
+    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTFFOUVCRGx6YjhyNXpHbDhBNU5GWmpUeWY3YmloYS1xUDF2WERxejZlb2dRbld3NVNIWFhTa2pnRHNYek10ZXF0azc1WjBnVkUwbjJFQUVabGMtQ0t1SXFlWFBKcnJjU1FGZGFnUW5feWdzRFl6SVh0TjdVNEViNEQ4QkI4bVRWT1hGR0dpMkNEQQ?oc=5",
+    "resumen": "n8n lanza Nod, un agente personal de código abierto para Mac y Windows Unite.AI",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-10T08:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "3d13ab8dc991",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs lanza Voice Design v4, para crear voces más realistas - Observatorio Blockchain",
+    "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUTB0ZnZKQXpwU25RYlZ4QTRrT0ZDdTZUbjB1X041SXJwTldPLXlCRUVhM2p2V181ZWQzQ3dzRFd3bTRwQ0FXNnRfbk9QVlhYaGswZ0Z1WlBGWnBpaUF3SWtpc3NLQmdSaEt2U0tjMF9FWFA5bDk1NW5mNk5qcy1aLWZuN3BiYWFMRmhkaFdtRQ?oc=5",
+    "resumen": "ElevenLabs lanza Voice Design v4, para crear voces más realistas Observatorio Blockchain",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-17T18:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "08d5e9c0cd45",
+    "tipo": "noticia",
+    "titulo": "N8n añade canales de Microsoft Teams, WhatsApp y API a la vista previa de Agents - Unite.AI",
+    "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPak9QZzNpRTR4Q05UM19ydEY5T3hHWllzRzkyUTNRZ2xLM3l5Tm1IYUp3c0t5eHVRVjdFSVRuclZUMTI3bUptMHNsRDB0UFJSYU5OOEVWSVNBYkdHOFV2QTRZMnc4d2p5ZHdoaUVYdm4taW9lYTJRVGdvRk5NcjdSckY4U2FrcXAtYVRnbUEtdjNIdkMyeWRmcQ?oc=5",
+    "resumen": "N8n añade canales de Microsoft Teams, WhatsApp y API a la vista previa de Agents Unite.AI",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-14T08:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "1ba3a76492c1",
+    "tipo": "noticia",
+    "titulo": "n8n: clasifica tu correo con IA y avisa con una luz Hue - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbFFlLVVWVzJiaE05c3ZRdzNMMnQwbXlwNjhZQllwejVEZTZCa0tnWlVROUEtT1djR3lvSlYwSjZzOTJaUk5vX3owODVBUXhKMWF2cEF2a015b1F5WDRuaW50UFlwb0NKNEhVd3Q5ZFA5aVRwMzFHZXpCcFdpdjVSbUcyakxmNXF1cEtMenR3?oc=5",
+    "resumen": "n8n: clasifica tu correo con IA y avisa con una luz Hue El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-11T17:54:42.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "6fb571c0b63d",
+    "tipo": "noticia",
+    "titulo": "n8n incorpora controles de protección en vista previa y mecanismos de aprobación para agentes de IA - Unite.AI",
+    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSWxBS05UTk1CUDkyTEFOVkdHYy1CclUxcUxRT1RqNUtVNldEZ3FqV1hmT0dtTl9iei1ObXlVSFhlUG5DcklXQUlPcXBIVWdRQmZaZWR4VWpqVS1rejFFcnM1cDFSNi05X0dCakkzdWNueFFnNVBPbmkyRkRfQUZKU3RqVzJtSTNuSjhHTTZvaklKUQ?oc=5",
+    "resumen": "n8n incorpora controles de protección en vista previa y mecanismos de aprobación para agentes de IA Unite.AI",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-18T16:37:05.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "ac45a6e26094",
+    "tipo": "noticia",
+    "titulo": "n8n conecta sus agentes de IA a Teams, WhatsApp y API - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMFRjSmZqM2d6c3JjVzdULXc4UjB2b1VobXlFeUxMeDFMYzV5aF9Rb21fYURYRXdHZGpWWXBVdERWb1NKZ0V1cVBGUXY3d1IycUtVbThfajVkWm9MSmQyOXNXTUU2UjRSUm43SmdBUkZXeE5ZSV9DUmhESTg1Y2N2b3RyeUtyWHpoSkNz?oc=5",
+    "resumen": "n8n conecta sus agentes de IA a Teams, WhatsApp y API El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-14T09:36:30.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "70fb77a741ae",
+    "tipo": "noticia",
+    "titulo": "Borja Batlle (ElevenLabs): \"La siguiente interfaz es la voz. Basta ver cómo los jóvenes mandan mensajes o piden ayuda a la IA\" - Business Insider España",
+    "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTE12dU8tRlFuc3NpSUowUlptaXduM2ZxODNMWVQ1STRTV0lDQTJGeVpUTG9xRU8yY19kUU84cXlZcnVkQmFzb0xISzE1QWJXSXhEUjNzQkNKY2xLR3QyRld3VEpWVVF5SnNhMHUydl9DRjhMdzRuempiQVIwWW9UelZVMU4wMjlLTFlnOHZ1TC1uRlJBMlVkR3Y4ZU5LMWFDWlJ4OFFuTWhMN2R3aXJhMWl0XzVtYmZjbGo5dm5nSEdUaHFlWjQ4YTVnVnFHQjBNRUJxb2VIQm90UEswTFpnUG9NcWNfNTFSX0YzV1JlZHd5VHJncDhZ0gH8AUFVX3lxTE1pYkU5YjItV094aTZ0X1dMc2JqS0ZTc2NuWFZTS0VFVmtJaTdsR0s0YXAyd0kyMUJiWU0zS1lKUlYtb1JCSUVjNlZ6eTVIVkhXOE1PUHYybTlQNnpkS1pmVzRFbm5IaGV4dVFvQVBIczdXVFZWOUR3eEtUUXBSQzRSTEkzaThBNHFGSzYxckQ5OTlxc0ZyYlJrUzhEQlFaNW85bEs2WjhhZ2lDVml5amQ3ZkNQbGN3aGdmcWtLY2Naem8yRzV3cGE0cUpab2NWd3ZaaFRFWXZQR2ZkWTJkbUlDWUp5WDhxcEItMDdScGVnYnYzbWE0YUNWbU8zeA?oc=5",
+    "resumen": "Borja Batlle (ElevenLabs): \"La siguiente interfaz es la voz. Basta ver cómo los jóvenes mandan mensajes o piden ayuda a la IA\" Business Insider España",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-09-04T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "f5ec2a9ae020",
+    "tipo": "noticia",
+    "titulo": "La valoración de ElevenLabs se duplica hasta alcanzar los 22 000 millones de dólares debido al auge de la demanda de agentes de voz basados en IA - TradingView",
+    "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lOW1hVkRRa0IxRTU5OW1pQ2txX0JQVTV1R21qa0MyRTUtczBseUlmckd2ekZOaU5PSWdKTzExSHBqd3RNaTVKeWVZT0pxZUN6MVZNSTBmQ2hJTXJUeXowOGtVRGwyVlh3bkVIWjBtSzF3b1VWenlZ?oc=5",
+    "resumen": "La valoración de ElevenLabs se duplica hasta alcanzar los 22 000 millones de dólares debido al auge de la demanda de agentes de voz basados en IA TradingView",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-09-30T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "4216cfba6bd0",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs, La IA tiene voz - RTVE.es",
+    "enlace": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hZmplZUMwalNDYW1VNzZBWERzMEVuSFhKbjJMRDJueDdKemZ4VkZPOEIxcUNka3NDbFI3Tmg2aXNWTFE5VHZYdkFiZUlvZ3FJa1QzTzdCRVU1M0d4d0JFaDNFV1VfbE9xTzVIbWpLWnZiT3RrMFFaVUo1VQ?oc=5",
+    "resumen": "ElevenLabs, La IA tiene voz RTVE.es",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-10-04T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "ae86b5e30c6f",
+    "tipo": "noticia",
+    "titulo": "adELA y ElevenLabs se unen para preservar la voz de pacientes con ELA: \"El acceso es gratuito de por vida\" - consalud.es",
+    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZTA2emdBU3RkT2ZBQzFwUDYwVm5KV1UxMWlxamhmMEhTUlBfMUZRZ0xlamtkMndUTHdiaXUtS0F1QW9OQUJ4VW00RE9VOEYtd0ZzVndYUXJFbDVnc0VMbzFPU3RHSU40WGJhNVVDZ2FDOXdNNHFLQnFiX01BVWtHNC1tZ0cxZ2NxZ281ZTdMbjM3Sld1WVQwV2I4b1FMSkloRzVTVFAyaFg0TmJTMDZVSHE0eThNdFF6QUN0aUNDeDFrLWVwWHJzSGdtNG9jSGN6NXpkM211dFNUR2RfV2ljalpCdw?oc=5",
+    "resumen": "adELA y ElevenLabs se unen para preservar la voz de pacientes con ELA: \"El acceso es gratuito de por vida\" consalud.es",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-06T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "fe43c0e0c90b",
+    "tipo": "noticia",
+    "titulo": "n8n estrena SCIM provisioning para empresas - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wWEJYbkNxQTlRa1VDWDdrV3dwdlJ6TDUwNFpmd2EzRFRGV3hfM3FIYlk4OGZ4RE9MNU5nS0pqM3V4MFRieWVpS2dJYWpadHdGYzV6TkNkQjVSTmhjcUJwSDhvc2hMcElpYUVYNGpvOWFxaTY1MXQxY1doWm5GMTQ?oc=5",
+    "resumen": "n8n estrena SCIM provisioning para empresas El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-14T16:06:38.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "4934e5e0919f",
+    "tipo": "noticia",
+    "titulo": "Semrush, Ahrefs o Peec AI: qué herramienta SEO y GEO elegir - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUXU0UEV6Y2w4RUxoeGhUMHlEcFdTQjJMbWYySGdVN2tINDdGc0JtUjZYWUpnVG4wUkMtS29Da0hhMTMxU1p0Rjk2RkRya1dZZnVuc1U4WGVETHAzQU1SSUlQOFpMell5UjVnM282NjJaU193Qmk3R09jZnk2ZmZfelQxSll2R041ZldncGF0bnV3QQ?oc=5",
+    "resumen": "Semrush, Ahrefs o Peec AI: qué herramienta SEO y GEO elegir El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-10T10:51:30.000Z",
+    "herramientas": [
+      "semrush"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "3ef4f92f549c",
+    "tipo": "noticia",
+    "titulo": "n8n compara 13 agentes de IA personales: cuál elegir - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdzYwcUZRY3Y3WEVKMElDejVyNE12MEN3T1VQcEdUWXQ0V1FoNkJEMzM3ME83dEppbzZBdHgwVFNCdkxmMG5DTlUtY3hzTnVQMTV6Si04Q29Sd3VBaXRuLTFEZ0xZblZBb2Y5X0cyTUZwS3FhczNPQzF1MUYzdmtIMmZDWHVPLVZkR2c?oc=5",
+    "resumen": "n8n compara 13 agentes de IA personales: cuál elegir El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-11T08:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "d087417c80a9",
+    "tipo": "noticia",
+    "titulo": "AI firm ElevenLabs to invest 'hundreds of millions of dollars' in India - TradingView",
+    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLW1BS0lkQzNERnNyMjh2RU1YZHMxVnJyWG1BQWdzeUJEZnJKNlV0LU5GSTNReXdTZnFkbmZJWng2WEFVQ1c4a1RpdThWaFZHU1d5dEF4TXRMc2FEdWtiWDdfQjhqd0ZWRlhZYnA4MV8tdlJMYUJwdHAzRWNISE5ydVBDRWV5TFlZUWl0Y0EtRWZrc3FtclNja2xhUF9feXFaRFUwc3h2UmNmZzB0ZXZFRXVMeXM0UGtKenpKTF9IN05zVkpTZVEwTExSVjlxUHVBVHlZaQ?oc=5",
+    "resumen": "AI firm ElevenLabs to invest 'hundreds of millions of dollars' in India TradingView",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-10-06T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "2b8bb32e0157",
+    "tipo": "noticia",
+    "titulo": "n8n presenta la distribución centralizada de habilidades para clientes MCP - Unite.AI",
+    "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmZRVUZWcDZCMUNoS3RBVXJNRWdEVmZWQUZVRjZsOU9RV1VaSFRac19yelVvTEtCN0lMd09wTjBrd0NONDM0enY0ZXl3RkJIalh2cnRqQjFFakR5QlNBQXIxSnZ3cTZ2RWlla1BjYXdxTWVSVGs3V2tnSWNQVWdyc3hucjVnRTQ?oc=5",
+    "resumen": "n8n presenta la distribución centralizada de habilidades para clientes MCP Unite.AI",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-02T08:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "d5cf3fcdacd7",
+    "tipo": "noticia",
+    "titulo": "n8n: 10 nodos para automatizar el mundo físico - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYXB5eld4RGg0QlRaczRqR1RPSXJ5Mks2M3dEcEw5bkZaRkxuQmoyTEFSREFVdEJJVTlVVDlyTjdfeW1hOHY3ODkyckRpNXdGeXVfMmVFRlhNZFZQUzFNNE5fV2NMV3FtOGFENC1YZUMwcU9LM2wzcHhvS1c1UFhzSGNn?oc=5",
+    "resumen": "n8n: 10 nodos para automatizar el mundo físico El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-08T16:39:30.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "ba8a43dea09d",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs lanza Eleven V4 con variante Turbo de baja latencia - Unite.AI",
+    "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMkEzRWNyOU9GTDVjVnhteGg1Q0ZVNXlYQmJoM2ozN0s4UEtMTWcyR2RYSDNNcUJqN2h4RW9TUUJxd3ZmMk1GU1hZX3dmNkFrVFZZVDNlWU1ZTy1tMUdsMWI3Y1NNN3RtTlFUQmhfMzBBWmUtNUVDbTlJM2lZcTl1WE5UMWs5bmF0NnNFTzhn?oc=5",
+    "resumen": "ElevenLabs lanza Eleven V4 con variante Turbo de baja latencia Unite.AI",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-09-28T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "2f42dd353aff",
+    "tipo": "noticia",
+    "titulo": "n8n: cómo evitar que una API key filtrada cueste una semana - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLVZ4SU90d0ZrVWc1MWt1MFZHRGdvU1lvOEl6bXRVa0dEcWxZc1pQM19KNllOUkNLcDh0ejd0ZFhfSGlLVlpIR29oT00zT3JDZmRIODVyVXZlakh3aW9XWnJFajQ3YmE0aFJGTENOMEhlSTdwajlVZ2o2ZW1RaDBYc1ZfUkpVYWNxVi1pMENPRm8xV3M?oc=5",
+    "resumen": "n8n: cómo evitar que una API key filtrada cueste una semana El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-09T20:33:42.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "b9ce025ed378",
+    "tipo": "noticia",
+    "titulo": "n8n: 1,7M de builders y la apuesta de SAP por US$5.200M - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU3R2RzItMm01cktsZU9kSUplaC0xQ1hjOGVmWV9kRVRfOTdEZ3A1QXJsM2VMbXA2WUhmelZPZUpRNkFUUFZWVlUtS0VhdmM1ZW52STBLajhUSWtpMnloeldrSXBqNmRmOTN2NW1jRHVWbXJSU29IdG5aZ0czQ0huV05nZ3lYVUZ4UmxZ?oc=5",
+    "resumen": "n8n: 1,7M de builders y la apuesta de SAP por US$5.200M El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-08T08:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "6cd169366f50",
+    "tipo": "noticia",
+    "titulo": "Integración de procesos de SAP con n8n - E3-Magazin",
+    "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83MEVkRWx3QTlKSTVQRjVwYmVsLUROaklTem5Od2F2NDktZEhDNXZlRFpWbmFXOUg4R2NJUWt5eVpTS04yd2NTM0oyQy1kRE1lNlMwalZsY0pkVUt2YUdYNnlOeUI5Z3hGQkVKbQ?oc=5",
+    "resumen": "Integración de procesos de SAP con n8n E3-Magazin",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-03T08:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "42b474c8bc14",
+    "tipo": "noticia",
+    "titulo": "N8n conecta sus agentes de IA con Microsoft Teams, WhatsApp y API - DiarioBitcoin",
+    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3RhbEFDTXE0TGZ1RGlPcFAyV3JTeUtQaDdBb1ZpUnd6aHJxbDFUeUI2WFZDR3l6ZEwwVGhhNjE5djltTThaMnNqX01lbEdndXVCdkd3NXhQb2dkRFdHOVVSekFXZkdSVzJoN0NqT21fZ2xqeU1SQUJmU3RBczktSHZjZGZMbUxwYnRUTFY0dTRoTDRfYlZsWmlGMWV2OFFSQ1RzWjY5UUFmZw?oc=5",
+    "resumen": "N8n conecta sus agentes de IA con Microsoft Teams, WhatsApp y API DiarioBitcoin",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-14T11:44:58.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "957fa5a48a4b",
+    "tipo": "noticia",
+    "titulo": "Ciberjueves de EducaMadrid y Agencia de Ciberseguridad: n8n aplicado a ciberseguridad, alertas y cibervigilancia - Comunidad de Madrid |",
+    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMnZVZXdJWHlHX082TUpZWmdpQ2Q0bGNKUmxCaEthdWtKbVl0MnFOaWdSSE4wY3M5aE44Y1VqOGpQV1N6VmMtSW84QU1JUnFwdEt6aWd3ekRvSjQwWjJBWk5UNDh5OEdtd1JLQ0VnMFpXUnZoMUtOZHEtZkhHSkZhT2F2eklTRTJBLUtNZ3NWTGhoUUl6UlpmNmR3M1l5ZzZhVWJTOU5Lb1BKa1FDbV9sVS1xcjN0V3FiUnJxeTlpVWd4b2pJYkZ5SnFhLXNpdWRLaGhUX2wxVXJ2aVJ3?oc=5",
+    "resumen": "Ciberjueves de EducaMadrid y Agencia de Ciberseguridad: n8n aplicado a ciberseguridad, alertas y cibervigilancia Comunidad de Madrid |",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-06-25T07:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "668711863d72",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs' valuation doubles to $22 billion on surging AI voice-agent demand - TradingView",
+    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaXE2ekRvMzRNOUVzZkdCSnpKUGptNnAtNzA5RDVPX2htZkN1NDVFcm4wRV9vS0RHWW0yOFQzeHgyc2VPVWI1NHVFOWxKZ2NvU0o0MUlka2VGR2NlNmFjeVBFX0NlMGhMdDIwSVdQNjh5MW5CUUdPR2hwVUVlUF9FZWRyQ0ltT3Q2cXhiMm8xUVl0X0VmSWhJa0NhM2tuLVZsbGpIV001NGd4MTBkN3h0WGdERWEyRm5WaWVfUGdPa29UZ1hRUjhUZURvVmx6MUVGRnlHYWFGdGN0MHpW?oc=5",
+    "resumen": "ElevenLabs' valuation doubles to $22 billion on surging AI voice-agent demand TradingView",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-09-30T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "3d0118a21420",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs duplica su valoración hasta 22.000 M$ - IndustriaMusical.com",
+    "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80MlNPWTJDbTRkaUdNelpTWmd1M1ZQZXJEQTFfMW51c3BuOTFhWkNNR19XNTRaSFlXaTg3YjdEY1c0bUYySGtGcEJKLVA3WFF4R1pabTJBMEllcjBQdE56enY3Z2tRRDZCRng3U05WU3NpOGUxS2hWT01zT3hNLWs?oc=5",
+    "resumen": "ElevenLabs duplica su valoración hasta 22.000 M$ IndustriaMusical.com",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-10-04T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "a43f69ecd6ff",
+    "tipo": "noticia",
+    "titulo": "n8n: cómo auditar y trazar agentes de IA en producción - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnlYVmNUM3dMbUJxRHV4b1JKUWhjV0dpTTE4OXdNMVoxeGFPQ3JyeHdoZWZLTE5LQno3RzMwaE1sNzUtbVVnTldVenluaGFfQ3VxdEoxck1XS0V2WjlJOGoycmJTNC10bUpVcFR4UGc5MFhKOGl4VGVxdW1Pa3B4MFpVSlZIbERwa040dg?oc=5",
+    "resumen": "n8n: cómo auditar y trazar agentes de IA en producción El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-24T08:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "68d4d6969f50",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs: agentes de voz con IA crecen 132% en México - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXYybzNfaWkzM1pXSTRnSjJfRXh6enp5Uk1QdDhudGxSNVBHVlVxTzhXa2xOVUpWb0hzTDduNDl6Rmo3UllxWTNhTF9LY2REOW85WDBhWFRGLURITTBjVUE3WFU5Qy1ncC1VNDhQSm1RVlU5a050YlNJZUVKQzdreDJaWU1MY3ZYRVh4SQ?oc=5",
+    "resumen": "ElevenLabs: agentes de voz con IA crecen 132% en México El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-17T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "ccd35f80b661",
+    "tipo": "noticia",
+    "titulo": "Huntress se une a ElevenLabs para combatir el cibercrimen impulsado por IA con nueva capacitación en seguridad multilingüe y con deepfakes - Huntress",
+    "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc24xSTRaeGxBUlhsTl9VeXdiM21DT1h0Y3NsVF9sZVU1Rm9nMXhad1kwdUY4bUFTTjNWbklmNzQtdmRBUXlSdWpJcFdHSG5RcUZhRDJ2MDdRU0NYWHFKNXo4LXBmR0ZJQTRfZ3FZM0xZNW9DZ3AxWVBGYzItT0VrSmg0M3N4Uzg5WEJfRA?oc=5",
+    "resumen": "Huntress se une a ElevenLabs para combatir el cibercrimen impulsado por IA con nueva capacitación en seguridad multilingüe y con deepfakes Huntress",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-10T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "43c40f30a3a7",
+    "tipo": "noticia",
+    "titulo": "SoundCloud y ElevenLabs: publicación directa de música IA - IndustriaMusical.com",
+    "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ3VtYkMwTW1POUFiVzJjTVFqVktvT3liMHVyWlZTOFdYYmZDcFplakExZXF6Z0dWb2VkTkJoczJDaXRCaDlnSUdDTXNWQU5TU09sMGJodHNLTkljSUdrMFVEcW4zTGFFWDZEWVYwc3c2TFYyMkkwX29peTNIOHFYODQxVXBBVnIy?oc=5",
+    "resumen": "SoundCloud y ElevenLabs: publicación directa de música IA IndustriaMusical.com",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-11T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "9d00545aa44f",
+    "tipo": "noticia",
+    "titulo": "De Marque y ElevenLabs se alían para impulsar el audiolibro en mercados no anglófonos a través de Cantook - Publishnews",
+    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaVFadmZaMVRuUmZ2TEJVbHJjYThwbWNyX3JvWlpNQUsxM05iTUhsWHVzQ0JrLWFZd1k3WmdsdFhBb3BNM1ZDQ2p6bU1Ebl90YWFoV0x3bFV5Zm1YMGhfUUdXOHY0aXFWYVM5cDJqVnZMei1lVTNUcnBXTkF2Mm9BcmhmM25neW5VZXVhQTZhVC02R3JOZVR4ZTVSNDFTUzd5aElnNGdrQTVORGlfUWprTzg2OUZpaHVBcjQyNFB0d3dGY3J5eVY1YQ?oc=5",
+    "resumen": "De Marque y ElevenLabs se alían para impulsar el audiolibro en mercados no anglófonos a través de Cantook Publishnews",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-10-03T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "23920b595d09",
+    "tipo": "noticia",
+    "titulo": "n8n lanza self-healing: la IA que arregla tus workflows - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZk43QzJvX0IzY01Xa09TY3h6MlpfeFNTLVdIdERJWXRDU3IzS3MyNWgxTWpfenpsNXg3UlNjLUxXLURpNWNpWnRMUkxBNlhqcTVOUExNTklNenlwUmVQNm1YR0xrTmp5WXQzbWtobnNqaVAzVXRzNGpNankzTFJuRnlnYkNxQUkxTEk2dUV3?oc=5",
+    "resumen": "n8n lanza self-healing: la IA que arregla tus workflows El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-01T16:33:43.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "7e93305e518f",
+    "tipo": "noticia",
+    "titulo": "Dos chavales y un pequeño modelo de IA contras las voces sintéticas de ElevenLabs: así da sus primeros pasos la madrileña Lokutor - El Mundo",
+    "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbU1pVlpwYXAteXhDd2FwQWpHdlR6bkNvT0FNa3N6TUZTTXZBeWJVY3E0TWN1aF81bk96eDZHQUlSSW4weWZ6eDFOaGNCMTlCUUVFY0M0X0gxRGdnblVfRXdJQ2wwcjZZVkVOY2JmNHJJZ050NVNKWDkzWE9IVWdXajhuSThJSS0w0gGIAUFVX3lxTE5jM0RnWGNsdlVZS2xObUItbHRxTEJwWk05SS1fSk5fQ2ZUcnIxWlVaTkt4NHRDS2hvdHZLR0RUSlVWVk5lZVNLU2dld0x0bnBzRjZMVVAtUlJqTjQ5eE9fQ19xd1N1eUN2UWdrMHkyRDhVWDFmcUJ6N2lwMUs1VjFGbW9vZmF3ODc?oc=5",
+    "resumen": "Dos chavales y un pequeño modelo de IA contras las voces sintéticas de ElevenLabs: así da sus primeros pasos la madrileña Lokutor El Mundo",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-09-30T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "c44345947abf",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs apunta a US$22.000M y predice IA casi humana este año - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYXFON2ZuTHJSekNSNF9RbFlIeEVjZnlyYUFSTW9UekNXRTVyNldVT3h4eVQ4RjVoVzYxOThoY2FIOTJBTGVRTUFwOHRjQzdCb3pzRUJlN3lWS3JiNl8wUkFna3VxeUptQW1CdlJDOFBqbHBjdHBTVlYyUjhMWVhaSHdDdEYtNm1TbkZMZ1dfZzNuV2tZamFmbmRn?oc=5",
+    "resumen": "ElevenLabs apunta a US$22.000M y predice IA casi humana este año El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-09-13T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "ce54005f8863",
+    "tipo": "noticia",
+    "titulo": "El unicornio europeo de inteligencia artificial ElevenLabs desembarca en España - Expansión",
+    "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUFJtWnVadWd2RzN2TlQyeVBhR3M2aS1ZeWVudDc2NlZ0Y2xrb2pJQkJfc1BNTHpIRkZVM3d5Zm53OEtqYjJJSEJfcm9Id010aVBBLTQ5WGFBU3NqTmhrZDQ4Q2t4SC1lX1hIUGlkSUcxeHJLUkhjOC1aOXl2OE1iMTEyZXNKWVg0ZmlhMTBHTTLSAZABQVVfeXFMUDFkMlF2aFRUMWpMUUF4QnhyLThtSWFnb0IzeEtZSkxQOUktRU9yZHhpM1ZaYmQyYkNCMEZsenF4ZUgzM2VFRXZxN1d0bVUxYnB2SEpEdHBMY2dBdkFzQ0tnS0g1WUxPT1VsWkVHeXJjVy1DeE1FSlV3ay1kT0FONlhvTmZXV2s1TkpVQzl6RVha?oc=5",
+    "resumen": "El unicornio europeo de inteligencia artificial ElevenLabs desembarca en España Expansión",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-04-28T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "c7293c7988f9",
+    "tipo": "noticia",
+    "titulo": "Borja Batlle (ElevenLabs): \"España tiene un apetito innovador enorme para liderar la revolución de la IA en la voz\" - El Español",
+    "enlace": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOTnU0WUxIRjREblliV2xBM2xLa09zQzFVdFd4SzZVVEF0VTZZcko0cEVPN2xKZmJkNHVwZWQ4cklRQkx0M0RUOElkZkhKVTZCbG1SOW4wbFJIX2g5cGdqNHpyQUVCRGplbFFjSURVZV9MX0YzQktaUHZET3hqM3hnNzZvTGs4RDFrUU1aZTUzTVhmTTE2RVE3aTNGbzlUR2w1M2wxWGVUOTNtMDNHS2h3U3NDaDI5Z3JZT0picDdtLU1vQXJGNWdoQ0ZWVDJBRUlBQzVtT0NZYTViWTgzbExoMlU3bDZESVNXV2hwZy1fUlNmTnBqcFUtTzFiZ2F5RzV5UEJTcnZscVFlNk4wYUplTm9MdlrSAZoCQVVfeXFMTWtfb2l5dXVhdGpseHpBSXF5V1lWS2tNbURFZDdXUnRWbE04SzZyZkFndVRsQk9TeG9OU01Qb09iSFpURHBXbHBUWjJxYVBwQkJxSG1RSmZWZFk5Y0lLYWJRNUxOUGQzQVVNTzdtajhvTllXeVZreEZFblFPNTMxMjU0dFdCblVjVHhnbVFSR3loLS1DcXRqWGVBQTlHcU94aGlXMXhnYW1Kb3YyUXNQS244Ukl4QWFlRkdTU3Y1LU9rdlZIR3VJTF9JYU9UNVc0eU9fNFBJY0k5V25jbkIySzNxZDJtbUx3Z1BKdHNwaHljUHgwT3NTWllvS3NpMnM0MHVXYnNpblFnSl9lWHdJVHVST19kNWVVdGhn?oc=5",
+    "resumen": "Borja Batlle (ElevenLabs): \"España tiene un apetito innovador enorme para liderar la revolución de la IA en la voz\" El Español",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-08-28T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "3ecee05e23f7",
+    "tipo": "noticia",
+    "titulo": "El unicornio europeo de la inteligencia artificial ElevenLabs abre oficina en España - El Periódico",
+    "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNVE5vQmp0RVFGcERBZzR2NHFEcVZaRGN0UF80ZDhGNE9mdXlvY2pzRFV0Y1pKQ09wb0dJQ0N2U2RGdTZReGpvcW1rMkhBSzFzbHg3MDdHNFZKcmp5VFJJMVloYW5WQVc0WWRhRVl1Wkd4RVJJTjc4QXR5VU5XemdwRVpscEFSWXhHX1ZfYndWak9EZWlIX0taUlpvS1lCMW85UWYxWE5XWTdNWmc0Y3lvb0dBTTR0ZFBPNlJZWkgxNmFvRzgtLUxRQlRNX1otTTA0MHc1Qi1vOEpNUXZMSDBKXzA4MUdTVEtyMnVDcFBCVElWTWMzV21PYjNSNDl6d9IB_gFBVV95cUxNc09oaWdNdmdZTUMtZDRHZGt5dUk3WFJBakNyd1Rva0FQVXdJTGgxMGRKNGxFTUkyZEZ2Um5hTDNRbm8xMHJ5U3JKWmJ0WlU5NFNEek9MY1ZOXy1VVTBZcWFRVWw2MTY5OUZyT0IxQ2V0UDl4N3lTbnJMSnY2V1dqWTdQbjBaVGlkVVByMi04TXNvOE1jTFNFNld5THRSRlNPRTRLSGR0eVNienVjaENIT0FTazQ4bXBmcU9ORWNKOHIwa0Rpb1JzSFZQOEdIYnZjWEtUSEtzSjBQNHhjZkE3eEMwOEtOVE4yaklHdEJsVUZ4UVMtZnJvVkJqSUgydw?oc=5",
+    "resumen": "El unicornio europeo de la inteligencia artificial ElevenLabs abre oficina en España El Periódico",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-04-28T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "beb42e7a3119",
+    "tipo": "noticia",
+    "titulo": "n8n multiplica por 4 su investigación con un agente propio - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWUxQaDhCb0k5bXc0LWtBdEZtY3VkRDMzYVFxT1ZWNWpMbDJoRGdsbk1UVVNtYnY0c0FqcEEtS2FIa0dzZWNzY1o3LVhFQkJIRmdVOEdGS2ZQLXZtaG8zSXl3WmJxcUlwYVRWQl91U00tY1QxMXpXdG51S0VLVzRpS3ItRVhRTWVtQmgtcVB0ckpwOTA?oc=5",
+    "resumen": "n8n multiplica por 4 su investigación con un agente propio El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-01T09:06:24.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "c773ca035bad",
+    "tipo": "noticia",
+    "titulo": "Perfil de Empresa en Google (GBP): Sugerencias y cambios - Semrush",
+    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdDVuQ2NWdEVoa0tRaUdUQ0w2Y3h4VXkwNV9vN09YY1BRbFhibXdqWUxueDBJMUJlVnhzVzVrQWo3dzJxNUtMVHRlbjNBeUxJZmF3OEUyZEdsRFZqaVdMYUZ4X3dWMnQtaWNfdkZmdHBWTkNyaERHU3RLWk84SmZweERYUEhVbVc1eW5GTkZUTlFLd1pFclFuMG52ekRXTGZCWjJ2TW1xOFNYLUJ2NGVLaFB2VQ?oc=5",
+    "resumen": "Perfil de Empresa en Google (GBP): Sugerencias y cambios Semrush",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-09T08:00:00.000Z",
+    "herramientas": [
+      "semrush"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "bba00e65b626",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs da créditos de voz gratis a 100 startups - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbWt2WUozZ29wWGFGYlZURFJZUGJmMTloTnZQU1ViRTlkSnB1Wmg3azM0QUtscmgtbUFGZ2E0M2EzT3dqTl95d3R5M1RuSzZkZWRPUjcxd3FrU01mNTl3eXFpUEFQTndLTk5SclozUmV4MDBtMTNpY3ktN2lfQzZpTGhFbHJoMFNLNWc?oc=5",
+    "resumen": "ElevenLabs da créditos de voz gratis a 100 startups El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-17T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "2ace31b0b6f7",
+    "tipo": "noticia",
+    "titulo": "HeyGen lanza Avatar 6 con gestos adaptados al guion y vídeo en 2K - Unite.AI",
+    "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdW5zdktTV2FHcndzZU1BT0FUMW5pVkpON1VYY0E5Tk0yMjNlcGduaUV4bEMwRkNGV0pnUHJXSGRwQXFmUFBkS1hOUlF6U2lVcHY2QnRjZVRlV1dJS0toRkp4WFc1b1AtcDd5c1R1ZFkxZnl3YlR2bE5KcTNxR2U2SnNLTExSX0tDbW5CcGczendxY00?oc=5",
+    "resumen": "HeyGen lanza Avatar 6 con gestos adaptados al guion y vídeo en 2K Unite.AI",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-17T08:00:00.000Z",
+    "herramientas": [
+      "heygen"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "f2a4f52d7480",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs apunta a una valoración de 33.000 millones de dólares en 2027 - Investing.com España",
+    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeFYwRnU0aklqcnZlcFhYUE0zT0k3Ykpubnlka0t3dmJtRm9YbmQzVzdsR2NQbkF2b0VQNGhWMUNmVXlYQ1FId2VFamZqWkRpdVlVYjRBSGpUT0xzamwybjRkenIxV1FYOVlzRlBBSXJ6ZzBubmpQQ0hiOW1idU1sUkhBRXlUSmlLRURvLTYwLUFfRE9VY3M2eTBsVl9LN3E1RnJHbmhQSkxZUUhPdEdaSXI1UlVvRUJJZnVIRlBWaGVKRzNnS2c?oc=5",
+    "resumen": "ElevenLabs apunta a una valoración de 33.000 millones de dólares en 2027 Investing.com España",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-25T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "73c8ccaf0b3c",
+    "tipo": "noticia",
+    "titulo": "n8n suma Skills over MCP: tus skills llegan a todo cliente - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmNxRXBLZ29WaE1tS0tSVjhFbTlkRnc5MkVpdEFIbG1TWFZpUW9lVEJaNExmVXVzM05xbFl6SmdOVkQzTlVpOGI4WkVKakJta0MzeVk4cG1EZEgySlFzeUpNdzNMbFFLRXlMSnNBQUsxOE5MUDlsQWlOdjBhNWREYTdFbmVXb054VE5yMEFGVlpiZw?oc=5",
+    "resumen": "n8n suma Skills over MCP: tus skills llegan a todo cliente El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-12-02T08:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "bb650b18b954",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs lanza ElevenAI: notas de reunión para equipos - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYW5mdnRrbHNmLTkwbkN3aVNReG5vUEx2a2ttdlozTlB3bjVGQmFMVWYzUE9ydGVMRkpmU2FaZVBLWS00WTlzTktpalNfeFNGaDF6NU1GOUFKV011MEt2YllOVEtkdGFVMWNzMzRVNU0yRllyRWZMVGI2dTY1Mk8yX19iam9KazZMQjRBQ1k3RQ?oc=5",
+    "resumen": "ElevenLabs lanza ElevenAI: notas de reunión para equipos El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-13T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "173fd03231c7",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs abre una 'pop up' en Madrid para entrevistar con IA a los dos pilotos de Audi en la Fórmula 1 - Infobae",
+    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQb1lQMWc3ZHVuXzg4SEN3enoyMS1ZcWh1WDlONEU3Q3pOX2Rnd2hIbXZWV29HMVhZRmFHeTF2V3RlZFFYMjRQSGp6bWxQMUw2M0FKMDN4QmJYOGFiVGRCOC1fV2R0Z3pMc2F4aVRqN2ZXbDQ4anE2UndaRm9KRWdkaUFjMDVCSDk1SGg2TmxFM0Itc2o0LU5YeXJCaUJmNU4wSDRuQmttNVJpamMzMzB5V0FqZUVhNFp6T2lXeTZMNm1PWXc0eS1uamcxMkZZbnZUZWxGVHdGeGtMZUdFSUp6RFZ5emRGZ2phNUhV0gGGAkFVX3lxTFB4ZkFfN2VqRlJNOTRBNVZjdjJnRFVrNVd5YlNhTi1lU3NSc0tFNlVBWUJUeE9yMTJ3VTlISjF6Uzdtak9xZFdBTVVZRHdQYW82NUJkczVFUWRZdzhJaUhpclo5NTFXOFMtdmlydkVSU2NfTUxwdmZWT0Y3enNXMzJXN1AxRjBOUzRXZHZ4cUN0RmxJeUVXbWVZcWc1NF9Kd0lGTE9Dbi15a3VHblc4VWI4TUY4WTdJQ2xiejAtdWJTS0RLeW1rME5DX09DN3QwYXV4MUlBeEg3LVNJUFFBb0ZHWndTQTAtS0hNS241TUpGZDVhQUN0Vi1BaEtDYmpLNVJSX0k4VVE?oc=5",
+    "resumen": "ElevenLabs abre una 'pop up' en Madrid para entrevistar con IA a los dos pilotos de Audi en la Fórmula 1 Infobae",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-09-11T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "ecfd3f0dfe22",
+    "tipo": "noticia",
+    "titulo": "n8n integra Gemini 4 Argon: MCP, Assistant y agentes - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2JvRWNJZHpoNDY1ZVdyMFhFdVFIZFdSNEZLTm5tSElfQ1plSlZjLWpRaVBMSXFOWWhhV25wNXVEZjdySzFqclhMYTA0QVY0OEtaek14Z3gzU1RicGxZY2JILTdPSmJpbC0zQ3lIbnhvZ3RkWTAxTW52ell3LTQta3FjUlpMWmRv?oc=5",
+    "resumen": "n8n integra Gemini 4 Argon: MCP, Assistant y agentes El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-10-13T07:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "0df8bbd343a6",
+    "tipo": "noticia",
+    "titulo": "La API de ElevenLabs incorpora un flujo automatizado para doblar audio y video - Diario TI",
+    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSHNLMUxpR0lFbW05ZXFXRk9OSFZTTDZTeUNOek84elQwWmpfcndMVWE4QXQ0TjNTYWNoSUhvTmlFTHpBNlNnWks1OGNyRk0wU0ZkUm9aU1QzM2pmck5mOVR5blgtc1VHeDdQYy1IR1piSnpjd1prN2RMY0pCbVRMUG5nVjFPbEJUclkxaVhhdEotRjVDc1FENUpDWlZIUTJ3Ym1obUUza2x3dw?oc=5",
+    "resumen": "La API de ElevenLabs incorpora un flujo automatizado para doblar audio y video Diario TI",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-08-06T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "a45ad40dd37b",
+    "tipo": "noticia",
+    "titulo": "MWC27 suma a ElevenLabs, Kalshi y SoftBank - La Ecuación Digital",
+    "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWHVQbFVEOGc0OGRIRlpacjhVQi05VkNuRDBSemZ5cnpUUGs2M0NSN0g2LTdLbzloLVZJbklYVFN6ZkxCelVFSC16LUVjRE5ULUxWN29wc2Fma2djcTNQbmZuWC1Nd21BTlNyMWN5bTNsMnZNTjBWUkxMaUdwYVRad0h6eVd4QXYyNHgxMA?oc=5",
+    "resumen": "MWC27 suma a ElevenLabs, Kalshi y SoftBank La Ecuación Digital",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-05T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "70e33643df83",
+    "tipo": "noticia",
+    "titulo": "ELA y voz con IA: ElevenLabs y adELA ofrecen acceso gratuito - Revista Perfiles",
+    "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT1dyam1Ba3VxU1ZzdUxEUW1tVUFhSWF3QlRfUFdnQlRFQk1SQzhSN2ZsaW1xZDY3ZnFqM1pKZHJwUkZWdll5emNUeWR4eWpkeFJmU0JpcHpiVEpwdWhGRzFMZW52eEJ6R182YjZrZ3RrRzl4Q2ZFNHktWUNUb090NE81X2FpNXRj?oc=5",
+    "resumen": "ELA y voz con IA: ElevenLabs y adELA ofrecen acceso gratuito Revista Perfiles",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-04T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "6c389c559490",
+    "tipo": "noticia",
+    "titulo": "n8n estrena límites de API por clave en la versión 2.47.0 - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWHVQRGZGTzhmY2VZUURldFFKNXFzMUxDS2hIaVp6WlpxZnE5aGZLejk0cTNrUERBeUxJd0RiM2dTWXhpOHlWMG1EN0J4ekVmZEpvT0ttcEVHNnVJWG04UGxMRGR0bzdTZzE2Y1R5Y3hib1pyWHdNUEJ5RU9VaHlmcGJicDhBWF9nRFBNRWUtRlhRUQ?oc=5",
+    "resumen": "n8n estrena límites de API por clave en la versión 2.47.0 El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-13T08:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "d69fe688e8ac",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs negocia una valoración de USD $33.000 millones para una ronda en 2027 - DiarioBitcoin",
+    "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPb2lkaGtNUlIwQW1oVmZfYlhuNjVHeDYtdHF3clItQTJjVnY4ZVlQcUNQcU5IN0xqZE43aklhTVlPWk9wMEpSQ1FrYms1SFl4S2dMLXRhMXJnSGFtSE4ydFpDYWg3MWszOTdGZU5WSVItZnNsVnliOVVWNmRkSnoxR2tzeGVHb1VLdzVmdmJJS2lIVGUtb2d5ODJ1SDRHMWRCdmEwdXVtODVOUDBqd2Z5czFJWEJRUzVvU1ZGVTN0SV9IYXNkY3FPcTZn?oc=5",
+    "resumen": "ElevenLabs negocia una valoración de USD $33.000 millones para una ronda en 2027 DiarioBitcoin",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-25T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "dab881ee226d",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs lleva su IA a Madrid con una tienda pop-up que solo estará abierta hasta el 13 de septiembre - La Razón",
+    "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOdlQxQmRhWFJvNkpuM0thbXd6SU5FaW8yZlhXSTBWT2VhZ1FldXpRaHRnZTBNQ0JaY0VpRDZUTW5NNFVJRzVOMHZqT2lYaDl4WFZDRTh2Z2pfRXlWblA2Zk1yUk1Zb3FLTE9KMFZQMmV3cUozTTE5MDJIV1JzWF84WnlRWHhSZ1V5dkxIN2dzM250Q3B0N0FKSEUxNVRlazdOcnlhRWlEckwyaUdIdURXQXR0Z0Q1XzZXX0I3RU5kaFQ1cmQzTEo1UHhoOU9Pblh6T3R3ZE4ybkRZckE3WldhaWh6bU5SbTBvNnFBTzlMaVZnQk54Z1FqNHA0YUVFOU94bHlHV3ozWHdCLUhKMFE?oc=5",
+    "resumen": "ElevenLabs lleva su IA a Madrid con una tienda pop-up que solo estará abierta hasta el 13 de septiembre La Razón",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-09-11T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "05003014b4df",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs lleva la toma de notas y el dictado por voz a los equipos - DiarioBitcoin",
+    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTA3NUxiNHd3MXJROU9ZbnMtMXNISWV4MzlPRGNqbkhZQ2lka3psLTJqZFJRaEJ5Q3VBd0pfOHY1UUdrSWNySmVXZVJxS1ZqUG9mZm44Vm91eS1KV0ZqYWNHcGM1aV9XVVgyLUh1TGU1cUtvN2NpRlVyTUs0R3ROZDBoYzRmOXk5WEl0MW9sN0pUQmNFUU8zblV2d0l4VW9rZDl1T0E3MDdYSkg5UWZj?oc=5",
+    "resumen": "ElevenLabs lleva la toma de notas y el dictado por voz a los equipos DiarioBitcoin",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-13T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "77745bc47bdd",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs y adELA se unen para que el paciente de ELA con afectación de la voz pueda preservarla con la IA - Infobae",
+    "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR2FPa09aczRYV25id1pBbWgwaUFZUXh3TTd2UW5rSnBjMXFPRmdGLUdERFVsSHp4T0I5aURsU0R5b1JIck9tWGtvbjN4bXFyXzhxc0hQZGtDb0hKREpuYWxnN1QxU1Bzdmt3SDNxb2pWYktLZHZDOXZVQUhvLXJqeWh6X2s3TklqVk5JdkJ0SVZONUsxb2x6djF6VXJ3VlFUMzJGTmtfMEk0NzB0b05pR2dRQ3FSbjhaeGZLenVwdFdZdUZyRlRqdjJJV2FZdjFLWExoODNZZWJ4UFVsNVhWdXd0THBXWUVBRGc2blRyTXBlUdIBjAJBVV95cUxON0lIN0xiRE4xQXRIRlNxVnA0NlBpYWVlczM3MkRWUEJnZkgtVlRIc0FyckU5ai1fcVNYVEhld3JpZUZQUk9VU3h0MFkxdmdHSkZCdmptUGx3QUNuRlduekc4bWlqWmxsUG05aFFXQVNYUk5EZll0UWJ3Z2lPVkNxQmFncVB4STRWeWdzYm05bDg5UW1HT3d6WlU2VzF2eElUTkZ1SG1JQkV2SEpxZ3ZjMTZWd29GbU5RaF8xRURUXzNRVjFnaURibjFsU2UzekNuVkk2U2pOS3BNNVQ4LVp2ajhuMzVrdzBQRnhsYXpDVVRYVW96cGV3eERhdXlHSkQxdEYza1ltTlhKN2Ri?oc=5",
+    "resumen": "ElevenLabs y adELA se unen para que el paciente de ELA con afectación de la voz pueda preservarla con la IA Infobae",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-10-28T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "eb48aec7148c",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs presenta dos modelos de voz en tiempo real y destaca su baja latencia - DiarioBitcoin",
+    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeGQ5cUFTajZjdmRmM1M4NEFuY042MFFfZXQtdWdmZUhrdC1rZWUwUllLTUp1MDItN1lfYlZUbDA5UlBDVWJVUFlNdlVBbGw5d3c4ekdhLV82SnktZDFPV2hSZ1pIM21ONFpDUUlvYlpxM09HcTd4UkgyeV9VS0gzVVBZS2xTbUZiQi0wYkxXbUpjR1pGYXg4LVZDU3pLSThOYmRmanVYSTkzV1psd25CclpoN1lBNlFibHU1NG10SQ?oc=5",
+    "resumen": "ElevenLabs presenta dos modelos de voz en tiempo real y destaca su baja latencia DiarioBitcoin",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-10-20T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "b0027c6e7570",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs duplica su valoración y alcanza USD $22.000 millones en una oferta para empleados - DiarioBitcoin",
+    "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYTAyYTM5M2pnQmxmTV9MZUh4RGxDYTZ4aDBoY0Jxa0tXdVZRSEtBc21vdFFOR0E4M1ZVS2Zhd0xwdkF1ZXp1YUNoX1N1UDRjRm8zQ1h0bkEwZms0M1o1S1hROFdEcTMxNUhuemZUeXZPZDBaWDhNVF91eWkwY25BdThFN2FKUnNiLWJOZFR2d0dwVFdkUHRHdTVSSHUta1U1OTlCOWJ1Z0xXT2pNMnVUOHd0amtvNzJfRWg0eTRieDZhLXgwNWFERlhTVnB2ZGVDMHFNMnIyUjVZdw?oc=5",
+    "resumen": "ElevenLabs duplica su valoración y alcanza USD $22.000 millones en una oferta para empleados DiarioBitcoin",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-09-30T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "56683e7db63c",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs y Chile: 44M de créditos de IA para startups - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTm1sSjh6YllvdlZZRXJlYkNobGhvZ292Q3VkbHY5VFdoZzRjeVU0N0lWUWc2X0VILTBWbTdWY0cxTUxVYThwbHZZb1FqU19zOXFzX083ekZOS3k5d09KUnNwajJJWmJBZk85N3dKQ040S0VNSU9uMXJCZl82Z3BUZi04eGJsX2ZXa3pTVVdB?oc=5",
+    "resumen": "ElevenLabs y Chile: 44M de créditos de IA para startups El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-13T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "034c0802ef74",
+    "tipo": "noticia",
+    "titulo": "Gemini 4 Carbon ya está en n8n: agentes más seguros - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNUxueUdpSkFSc2VjYjVtajRUQUhWN3diRkhHamRrcnhkVTF2bFRWQ1hhcG9ab0E5MFVxeDZzR2pVNUptSXktTmlZZGlNbC1DLUJiNXJxSjFyRjV2NkhMTW5hZU1sYzZjeFBpbWhDVnJ6ZlhQb1hsdGZCSzkxV0djOTRoMlVCZ2NE?oc=5",
+    "resumen": "Gemini 4 Carbon ya está en n8n: agentes más seguros El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-10T08:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "8fa653331926",
+    "tipo": "noticia",
+    "titulo": "Nod de n8n vs OpenClaw, Hermes y Grok Bot: cuál elegir - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWWZGYnVLSlVTTXlFb1lUQ2hBN3ZRcTJOa1AxcVdheE1fbkFRRXFPTnY1MWpZbi1Kc3FGRjdsTl9JSEphNzllVEVoUExPNjdYV3JNbmV3X2c1aUVlWXVnZzY3WnhDVGFYX3lEUVB1WDR3VnZ0N1pERzV3cy1ha3dXMVY0WVgycDVCekhv?oc=5",
+    "resumen": "Nod de n8n vs OpenClaw, Hermes y Grok Bot: cuál elegir El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-17T08:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "9f3082b044a7",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs podría alcanzar una valoración de USD $22.000 millones tras una nueva recaudación de fondos - DiarioBitcoin",
+    "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS3BEWGlySHlfZDBPX2w0ZHlkV2puLVRJVGVlaWNyNjFQekZleTkyT0cyWUJVNk9TQ2Mwd0xFWFJkYm9KTUNhazJjQTNlUURIWE1qMl96RlVJSlZ4aHpibUVqVS1XbmN6R2tTd0xwV2lTT1NLSmxLNEI0ODRMQmVTc2JreklfU2RKY3VxSWY3ZXA4R3BrZWU4ZFNMMXRWRWRHNUpLXzctZXFRX1lzNDladTdXZkFyeGxFdmZJT2RzS2pYc2VZSlFlSEh0R2ZoM3NNWkFKbjFXTQ?oc=5",
+    "resumen": "ElevenLabs podría alcanzar una valoración de USD $22.000 millones tras una nueva recaudación de fondos DiarioBitcoin",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-09-24T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "42c1fe389a86",
+    "tipo": "noticia",
+    "titulo": "Substack o beehiiv: cuándo pesa más la comisión del 10% - quasa.io",
+    "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNFJ4b01ZTlFwLXNiTGVzWS1ieVpsWVpxR0drSk1rTWtVeW5uVXF1Q1h2VDFXY2NMUnlDcjlRbGxzNFMxTW9YS1FSQXpod2ltQlFyNkczQjhSLUpnTXhNOWJYTTlZVFFTby1zbzk5UnF2dEZoam8xckZJT0N1UHpLbm1fQ1pMM0dpZVBuUmhaRHRyVTA?oc=5",
+    "resumen": "Substack o beehiiv: cuándo pesa más la comisión del 10% quasa.io",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-10-06T07:00:00.000Z",
+    "herramientas": [
+      "beehiiv"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "a3c2d3b5d592",
+    "tipo": "noticia",
+    "titulo": "Chile y ElevenLabs acuerdan créditos para startups, aún sin bases - quasa.io",
+    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWlMZUhNMmpjZ0ZJeWRwS2dUV0NfeEQ5cC01Y3NScVBJdzdmTkx1SFJvTmNmZFdPQlRPNG1yaldjMEpaWVhYZkZpRC1WWkZLUEJlUFl3QjJEX2NIZG0telJ2MUM3UzJLLUw2b2cxS3Z0RU1YRGpIT005V0pTa3lJWm5ReXh1bmZHdFV3TWdvVi04ZThVU2hPMDVSU2U?oc=5",
+    "resumen": "Chile y ElevenLabs acuerdan créditos para startups, aún sin bases quasa.io",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-16T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "8f156660339a",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs contempla iniciar los preparativos para una OPI en 2028 - DiarioBitcoin",
+    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU01RUG9GRDBwUC11bDY3andaVjhWRXpWTkIteDBZVVJSODF6R2p2Q1Y4QzZOeUNtN2NlMmM1M0tPU2ZxZW1fWXBXRlZkTEIwd3VHUGw5TGFJcVB3NnZFSFU1WFkzOTEtLWR5LVBuSzEzSjQwek1oLTVCRUZ6ZjRrTUhrdnlLRXNzazRqNkF4WTREanFLd2Q5dWlYS1RoTlFybko2UHl2MnVYZHpfV05JbWFHRWFKRTIt?oc=5",
+    "resumen": "ElevenLabs contempla iniciar los preparativos para una OPI en 2028 DiarioBitcoin",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-04T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "d3d161740a77",
+    "tipo": "noticia",
+    "titulo": "Substack crece más despacio y beehiiv incumple su meta de ingresos, según el WSJ - https://fomoera.com/",
+    "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQamVCYXFRUF81NmVGdVBPXzhaYnUwX0pnamVCT2xWXzJSWk5PYWZ1bkh1MjhpdWNSbFk2c1BJYXgxNkx6eGdvQWRkalkxOUk2LUMzUVZuWE41UEVVRWd3V1ZBWjV5VTFVdERYUllWZjN6Zy1Bb0VKdVlVbFZ0ck1wMTBpSVdXYXZEemRuVGRn?oc=5",
+    "resumen": "Substack crece más despacio y beehiiv incumple su meta de ingresos, según el WSJ https://fomoera.com/",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-29T08:00:00.000Z",
+    "herramientas": [
+      "beehiiv"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "bc60dc470825",
+    "tipo": "noticia",
+    "titulo": "HeyGen, crea vídeos basados en tus ideas gracias a la IA - El Grupo Informático",
+    "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcjVfSHRJdDJVSWF6aXFMZDJ3aE5jdlVZYXU3eGhET2hPYjdWLWlXWkFlMk40TDVOcC13Sm9hSEtRVEdneTZiUW8taUdkUFJCdk5JRTNxRVZSM0FtSDlYNHhkNWFrXzg4cG1jXzUzeFZkRFdoU0ZtQ2VMT1Z5RDg1TnZR?oc=5",
+    "resumen": "HeyGen, crea vídeos basados en tus ideas gracias a la IA El Grupo Informático",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-08-17T07:00:00.000Z",
+    "herramientas": [
+      "heygen"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "22dc2a8883dc",
+    "tipo": "noticia",
+    "titulo": "Universal Music y ElevenLabs crearán una plataforma musical con inteligencia artificial - DiarioBitcoin",
+    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRDF1WS1oQ3VGajZEYkppNjg2blo2cEtOYmxfaU5fNUM3UU9zaUF0ZDNSaXI1Ulg2MFBrWEdlaHdTcTd2M1ZPT0cxQUxxWTFQa3pxdEoxcHUxQzhuSHNEcG5saXJhZ2cyS2FYZ1pONmMxVWNfWWxTdTNac2VTdU81WVZJcURfYjE3SWg4ZTdGbGhiVDFVZndiaFdadU5uR2psMDFlRjJJYUNpaGtqMUlmbFJMaVk5YUtxRXBLWUU0UW9sbW1VOEVnSA?oc=5",
+    "resumen": "Universal Music y ElevenLabs crearán una plataforma musical con inteligencia artificial DiarioBitcoin",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-09-18T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "38034d21a740",
+    "tipo": "noticia",
+    "titulo": "Gemini Notebook y ElevenLabs: cómo escuchar textos con IA - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLVVxTmNkZ3VkNHdIYWp6eGFUSkEyNFRVVm54b1c5QzItTHhSRlhtU21uS3pVSXBQbWlxcE1DdW41RWlDTUxSZzNxZlBnVzIzVExhQzJUZ1luMEduUVJvbzNJVWJRWVVBNGp1a3BLcm05YWhiWV82NkJEYkxLNEI1eVdVM3V5OC1MVklEdXpyMEw?oc=5",
+    "resumen": "Gemini Notebook y ElevenLabs: cómo escuchar textos con IA El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-10T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "3d35b91b7eb9",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs preservará la voz de todas las personas con ELA en España de forma gratuita - The Objective",
+    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHl2el9WdE1BTmk2aHJXWVpGbDBaX3FKV19Nb1hnVlk1U2tfaDVyOTJNVnBIVHE0N210alRSNTR4RHliSU1PZEZGRTZ5bHIyU2dBMlZhck5yUURuQTFkLUJTV25FQjlFbXVZOFRxYXhWVDNfSHVyOXFTTDBOTGJVZ2QxUW5UYnRtU3pwM1YwcWZuc1ljaDMyTVIzVGpSUmNYZkk3TGZRdG1Hd9IBrwFBVV95cUxQNVozaTF1bkhTa2hMcHRMOUhCaVZvcVFFOWlwdkY0N2tpbnk0Z2VsQjA0UFBZcnhnek9qakpBT21WQWE3VU9JZTBzU1A1UG5hR3hUN0RFeUJsZk9HVW9lcDVaNzhKMzY3RFFUaUZYV3ZHMk1YMjdfc0xBcHBTcFNPN3UwV3J6M2Z1MVpTeUxpUHhCM3NBMHV4cnNqbXBKSDNfd3h4VE5uTWY3ZHV1Xzdz?oc=5",
+    "resumen": "ElevenLabs preservará la voz de todas las personas con ELA en España de forma gratuita The Objective",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-10-28T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "b3e5911d2e19",
+    "tipo": "noticia",
+    "titulo": "Artículo: Ministerio De Ciencia, Tecnología, Conocimiento E Innovación Y Elevenlabs, Empresa Líder Mundial En Investigación Y Productos De Ia, Firman Mou Para Ampliar El Acceso A La Ia De Las Startups Chilenas - Ministerio de Ciencia, Tecnología, Conocimiento e Innovación",
+    "enlace": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPb2hTOTRvOXlrak95UFRjMEZXTllwR2RNNFB0Nk52Um0xMmJtWFg3dGF3NnRSWjZkakFpeUl3VjUyS082S0JUSGxGNTBBWjZnMGdNYlJKSjJ3dkI3eVFxRUJ0bkhNUjQtMS1mTUNkTFhSOHhNMzRLMTcxSW9MQnFvY1ExYkIyNTJreHhWRVd4SmpSLUtGLThOWFEzSDlDQTJNZ2lxUWJ1RWJBMU1xZXIzSXFlWTNTbFppNnR1YUIzUHVaUUdJWWxkYUNtYVhRNjBHeVFCSjd3cDFWUDUwemFHYUZ2VUE2QTFPSHBmenc4YXZQVXp6NjUxMmZNV3B4UnpzY1F0bXhDZWZaVE9Sc09nRWZCS2xEQUhoZmJLVVZ2akY5dVA5Q3hUX3RsSkdhMktzckxyeUNYMU01c1BHdE5tb2o0SUpGekFwbHAxUnZ3bjRNQ0Vkcnc?oc=5",
+    "resumen": "Artículo: Ministerio De Ciencia, Tecnología, Conocimiento E Innovación Y Elevenlabs, Empresa Líder Mundial En Investigación Y Productos De Ia, Firman Mou Para Ampliar El Acceso A La Ia De Las Startups Chilenas Ministerio de Ciencia, Tecnología, Conocimiento e Innovación",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-11T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "4143105adc7a",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs y Chile: 44 millones de créditos para startups - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1lHamE2NzdfVndoanFLWERySWJtTDZsU3JxZHk1a09CUGRCRFlycGJfYmNBV0x6LVBibnZwdGZla1I5aklYaEVLUWVkb0pZd3RNZng2WTBUbnAzWDhGejB1OVZhXzRheThkazlIM19DckZoUjdvd3JOY2dBR2prR05nWU1UYmVBMmMyeE5ySDd1RkE?oc=5",
+    "resumen": "ElevenLabs y Chile: 44 millones de créditos para startups El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-11T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "e1a165086231",
+    "tipo": "noticia",
+    "titulo": "Universal Music y ElevenLabs lanzan música con IA: los artistas cobrarán por cada canción - MONCLOA.COM",
+    "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQclI5RFFqRnoxdnhTWTFlaDZEcWRrWWRzNWNjQk9GNzZqRUhRRGVPYVBONzRJSUh0dE1jMXMwMm40QmxJeEFhSzROcDVhQVpXcGpRZXlYOUtFeDFDOTlEYk14aUV5VmZ1T0lENDJFcHh4SzIzRE1VSWZXNVNwcXFLOEIwQk80WDQ?oc=5",
+    "resumen": "Universal Music y ElevenLabs lanzan música con IA: los artistas cobrarán por cada canción MONCLOA.COM",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-09-12T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "3c0b0fef277d",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs dobla valoración a US$22B con oferta a empleados - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU1FWXzRWNmMwelhPa1J4VGVUTkpvc0ZwanR1VU8yME5weHIwZEkyVkFNdFJ3SUtWWW9qVk9aSzVLYnZXano4NHZuUGx4aXMtR1dUa2VMODdodHdrLWtwRjNOeGxRbXBjcGMwQ0xwclo2Y1NKc0lyalZweU93NW1Ob0E1Sml0b2VLY1FnOWNVQ3g2Ukk?oc=5",
+    "resumen": "ElevenLabs dobla valoración a US$22B con oferta a empleados El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-09-30T07:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "3267a1694b3c",
+    "tipo": "noticia",
+    "titulo": "Qué es n8n: workflows, IA y precios 2026 - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZLVdDYndMdW9EbFp4YS14SWVSZnZlSlZkbVdoNDBVMTAwV0RZVFd0ckx6akhmNlQ4Z0p3aWFfUmdZamtlUEVoVGNYZ282dERpd0FoaHRUNDlTNzVHNXNZNnVDWENzb0kybEFZenhNSU9iV3YtMlFtcg?oc=5",
+    "resumen": "Qué es n8n: workflows, IA y precios 2026 El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-04-15T07:00:00.000Z",
+    "herramientas": [
+      "n8n"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "e5f1dd078644",
+    "tipo": "noticia",
+    "titulo": "ElevenLabs abre 100 cupos de IA de voz gratis en Chile - El Ecosistema Startup",
+    "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZWk4eVF2UU1OSDJYOUtBNHpLcGVFX0lqLUJqWE82WWRZRG1iNXpvNHlDWnJOd3dqWVgtYlBYNGV0T1lScEU1NW85cFlvSFpiOVFIUkhJV3N6a0p2b0Fsb2hqYmthSzd4dmVxZXhhMnBsM1l2LV9JVnRVZU1wUFFMMERZZFNoVlp0ZS1mNjVn?oc=5",
+    "resumen": "ElevenLabs abre 100 cupos de IA de voz gratis en Chile El Ecosistema Startup",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-11-17T08:00:00.000Z",
+    "herramientas": [
+      "elevenlabs"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
+  },
+  {
+    "id": "8a27ae28b2a1",
+    "tipo": "noticia",
+    "titulo": "Substack o beehiiv: cuándo el 10% cambia el ganador - quasa.io",
+    "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeTRLSV9TdFp2NmpLbm5kUE0xRWJTUHVRZWE3dG00TnF3TlFVdXpIclp5VmRNLVFUQy16UEluMms2YUY0blFyTU5HZU9KLTJpZEFQMzBYeFRlRFREWk1pWkFFT25jVWNUbHlPczhLekR6aFM0RWJIMlF1OU4xcTNRQUZQMjYzUFhU?oc=5",
+    "resumen": "Substack o beehiiv: cuándo el 10% cambia el ganador quasa.io",
+    "fuente": "Google Noticias: marcas del catálogo",
+    "fecha": "2026-09-07T07:00:00.000Z",
+    "herramientas": [
+      "beehiiv"
+    ],
+    "estado": "pendiente",
+    "puntuacion": 10
   }
 ]
